@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comprehensive list of AI/deep learning/machine learning resources applied to cardiology">
+    <title>Awesome AI Cardiology</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🫀 Awesome AI Cardiology</h1>
+            <p class="subtitle">Comprehensive resources for AI/ML/Deep Learning in Cardiovascular Medicine</p>
+            <div class="header-links">
+                <a href="https://github.com/HabibMrad/awesome-ai-cardiology" target="_blank">⭐ GitHub</a>
+                <span class="license">MIT / CC-BY License</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <div class="search-container">
+                <input type="text" id="search" placeholder="🔍 Search papers, datasets, repositories..." />
+                <button id="clear-search">Clear</button>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="code">Code</button>
+                <button class="filter-btn" data-category="datasets">Datasets</button>
+                <button class="filter-btn" data-category="papers">Papers</button>
+                <button class="filter-btn" data-category="challenges">Challenges</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Introduction -->
+        <section class="intro-section">
+            <div class="info-box">
+                <p>Open access resources for AI applications in cardiology. All rights granted for use and re-use of any kind, by anyone, at no cost.</p>
+                <p><strong>Original Author:</strong> Craig Bailes (<a href="https://github.com/cbailes">@cbailes</a>) © 2019</p>
+            </div>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="quick-links">
+            <h2>Quick Navigation</h2>
+            <div class="link-grid">
+                <a href="#code" class="link-card">
+                    <span class="icon">💻</span>
+                    <span>Code & Repositories</span>
+                </a>
+                <a href="#datasets" class="link-card">
+                    <span class="icon">📊</span>
+                    <span>Datasets</span>
+                </a>
+                <a href="#papers" class="link-card">
+                    <span class="icon">📄</span>
+                    <span>Research Papers</span>
+                </a>
+                <a href="#challenges" class="link-card">
+                    <span class="icon">🏆</span>
+                    <span>Challenges</span>
+                </a>
+                <a href="#tutorials" class="link-card">
+                    <span class="icon">📚</span>
+                    <span>Tutorials</span>
+                </a>
+                <a href="#teams" class="link-card">
+                    <span class="icon">👥</span>
+                    <span>Research Teams</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Code Section -->
+        <section id="code" class="content-section" data-category="code">
+            <h2>Code & Repositories</h2>
+            <p>Open-source implementations and projects for cardiac AI applications.</p>
+
+            <h3>Notable Repositories</h3>
+            <div class="resource-list" id="repositories-list">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Datasets Section -->
+        <section id="datasets" class="content-section" data-category="datasets">
+            <h2>Datasets</h2>
+            <p>Public datasets for cardiac AI research and development.</p>
+            <div class="resource-list" id="datasets-list">
+                <!-- Will be populated by JavaScript -->
+            </div>
+
+            <h3>Dataset Generation</h3>
+            <div class="resource-list" id="generation-list">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Tutorials Section -->
+        <section id="tutorials" class="content-section" data-category="code">
+            <h2>Tutorials</h2>
+            <div class="resource-list" id="tutorials-list">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Challenges Section -->
+        <section id="challenges" class="content-section" data-category="challenges">
+            <h2>Challenges & Competitions</h2>
+            <div class="resource-list" id="challenges-list">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Papers Section -->
+        <section id="papers" class="content-section" data-category="papers">
+            <h2>Research Papers</h2>
+            <p>Comprehensive collection of research papers organized by topic and application area.</p>
+
+            <div class="papers-nav">
+                <button class="paper-category-btn active" data-paper-category="all">All Papers</button>
+                <button class="paper-category-btn" data-paper-category="diagnostics">Diagnostics</button>
+                <button class="paper-category-btn" data-paper-category="prediction">Prediction</button>
+                <button class="paper-category-btn" data-paper-category="prognostics">Prognostics</button>
+                <button class="paper-category-btn" data-paper-category="treatment">Treatment</button>
+            </div>
+
+            <div id="papers-container">
+                <!-- Papers will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Clinical Trials Section -->
+        <section id="clinical-trials" class="content-section" data-category="papers">
+            <h2>Clinical Trials</h2>
+            <div class="resource-list" id="trials-list">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Teams Section -->
+        <section id="teams" class="content-section">
+            <h2>Research Teams</h2>
+            <div class="resource-list" id="teams-list">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- News Section -->
+        <section id="news" class="content-section">
+            <h2>News & Meta Resources</h2>
+            <div class="resource-list" id="news-list">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Website built for <a href="https://github.com/HabibMrad/awesome-ai-cardiology">awesome-ai-cardiology</a></p>
+            <p>Original content © 2019 Craig Bailes | Licensed under MIT & CC-BY</p>
+            <p>Last updated: <span id="last-updated"></span></p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
